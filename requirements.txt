@@ -1,0 +1,6 @@
+Pandas
+Seaborn
+Matplotlib
+Numpy
+Streamlit
+Joblib
